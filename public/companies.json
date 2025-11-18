@@ -1,0 +1,12 @@
+{
+  "companies": [
+    { "id": 1, "name": "Brightwave Labs", "industry": "SaaS", "location": "Bengaluru, India", "size": "51-200", "founded": 2018, "website": "https://example.com" },
+    { "id": 2, "name": "Green Logistics", "industry": "Logistics", "location": "Mumbai, India", "size": "201-1000", "founded": 2010, "website": "https://example.org" },
+    { "id": 3, "name": "FinSolve", "industry": "Finance", "location": "Delhi, India", "size": "11-50", "founded": 2015, "website": "https://finsolve.example" },
+    { "id": 4, "name": "Alpha Health", "industry": "HealthTech", "location": "Bengaluru, India", "size": "51-200", "founded": 2016, "website": "https://alphahealth.example" },
+    { "id": 5, "name": "EcoEnergy", "industry": "Energy", "location": "Pune, India", "size": "201-1000", "founded": 2009, "website": "https://ecoenergy.example" },
+    { "id": 6, "name": "BlueOcean Media", "industry": "Media", "location": "Mumbai, India", "size": "11-50", "founded": 2012, "website": "https://blueocean.example" },
+    { "id": 7, "name": "QuantumAI", "industry": "AI", "location": "Bengaluru, India", "size": "51-200", "founded": 2020, "website": "https://quantumai.example" },
+    { "id": 8, "name": "LogiTrack", "industry": "Logistics", "location": "Pune, India", "size": "51-200", "founded": 2014, "website": "https://logitrack.example" }
+  ]
+}
